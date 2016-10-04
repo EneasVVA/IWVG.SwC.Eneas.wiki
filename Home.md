@@ -23,8 +23,8 @@ Insertar un nuevo método que permita modificar las coordenadas.
 Insertar un nuevo método que transforme el nombre a mayúsculas.
 
 ##Clase DecimalCollection
-###Feature\#03 - Unir nombre y apellido
-Insertar un nuevo método que realice la suma de todos los elementos de la colección.
+###Feature\#03 - Multiplicación de elementos
+Insertar un nuevo método que realice la multiplicación de todos los elementos de la colección.
 
 ##Clase Fraction
 ###Feature\#04 - Comprobar si la fracción es propia
